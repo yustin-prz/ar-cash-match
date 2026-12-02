@@ -1,0 +1,1312 @@
+[
+ {
+  "payment_id": "PAY-001",
+  "scenario": "deduction",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-17359",
+     "amount": 7246.5
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "short_payment_deduction",
+     "invoice_id": "INV-2026-17359",
+     "amount": 168.0,
+     "evidence": "Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-938)."
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-002",
+  "scenario": "multi_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16909",
+     "amount": 3202.95
+    },
+    {
+     "invoice_id": "INV-2026-10642",
+     "amount": 1747.81
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-003",
+  "scenario": "early_discount",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C002",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-17767",
+     "amount": 5741.18
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "early_payment_discount",
+     "invoice_id": "INV-2026-17767",
+     "amount": 114.82,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-004",
+  "scenario": "partial_payment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-12753",
+     "amount": 1455.0
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-005",
+  "scenario": "exact_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C001",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11199",
+     "amount": 6916.52
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-006",
+  "scenario": "ambiguous_amount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "two open invoices have exactly this amount and nothing identifies which one is paid",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-007",
+  "scenario": "ambiguous_amount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "two open invoices have exactly this amount and nothing identifies which one is paid",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-008",
+  "scenario": "deduction",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19002",
+     "amount": 5517.84
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "short_payment_deduction",
+     "invoice_id": "INV-2026-19002",
+     "amount": 96.0,
+     "evidence": "Rebajamos $96.00 por 4 unidades dañadas en la entrega (reclamo RC-266)."
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-009",
+  "scenario": "overpayment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-13575",
+     "amount": 3086.82
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 1000.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-010",
+  "scenario": "already_paid",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "references an invoice that is already paid: possible duplicate payment",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-011",
+  "scenario": "unearned_discount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "discount taken outside the 10-day window",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-012",
+  "scenario": "no_ref_unique_amount",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11271",
+     "amount": 1131.17
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-013",
+  "scenario": "unearned_discount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "discount taken outside the 10-day window",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-014",
+  "scenario": "partial_payment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15823",
+     "amount": 2853.0
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-015",
+  "scenario": "exact_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-17353",
+     "amount": 3033.34
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-016",
+  "scenario": "bank_fee",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11126",
+     "amount": 6562.8
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "bank_fee",
+     "invoice_id": "INV-2026-11126",
+     "amount": 19.0,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-017",
+  "scenario": "early_discount",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C004",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11064",
+     "amount": 7657.9
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "early_payment_discount",
+     "invoice_id": "INV-2026-11064",
+     "amount": 153.16,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-018",
+  "scenario": "no_ref_unique_amount",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15140",
+     "amount": 6412.49
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-019",
+  "scenario": "multi_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16850",
+     "amount": 902.74
+    },
+    {
+     "invoice_id": "INV-2026-12702",
+     "amount": 3377.82
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-020",
+  "scenario": "group_payment",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C012",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-12243",
+     "amount": 896.71
+    },
+    {
+     "invoice_id": "INV-2026-17053",
+     "amount": 6079.0
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-021",
+  "scenario": "bank_fee",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C001",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19501",
+     "amount": 7043.06
+    },
+    {
+     "invoice_id": "INV-2026-17474",
+     "amount": 4057.03
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "bank_fee",
+     "invoice_id": "INV-2026-19501",
+     "amount": 30.0,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-022",
+  "scenario": "no_ref_unique_amount",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19388",
+     "amount": 6721.82
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-023",
+  "scenario": "bank_fee",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11533",
+     "amount": 1928.89
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "bank_fee",
+     "invoice_id": "INV-2026-11533",
+     "amount": 20.0,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-024",
+  "scenario": "already_paid",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "references an invoice that is already paid: possible duplicate payment",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-025",
+  "scenario": "group_payment",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C011",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16233",
+     "amount": 6762.33
+    },
+    {
+     "invoice_id": "INV-2026-13780",
+     "amount": 8046.52
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-026",
+  "scenario": "credit_note",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14056",
+     "amount": 3944.36
+    },
+    {
+     "invoice_id": "INV-2026-16519",
+     "amount": 1562.28
+    }
+   ],
+   "credit_notes": [
+    {
+     "credit_note_id": "CN-2026-0407",
+     "amount": 275.9
+    }
+   ],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-027",
+  "scenario": "typo_ref",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15572",
+     "amount": 880.61
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-028",
+  "scenario": "typo_ref",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-18137",
+     "amount": 6537.92
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-029",
+  "scenario": "typo_ref",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15737",
+     "amount": 461.95
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-030",
+  "scenario": "credit_note",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14709",
+     "amount": 1353.86
+    },
+    {
+     "invoice_id": "INV-2026-12119",
+     "amount": 5755.79
+    }
+   ],
+   "credit_notes": [
+    {
+     "credit_note_id": "CN-2026-0405",
+     "amount": 125.83
+    }
+   ],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-031",
+  "scenario": "deduction",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16580",
+     "amount": 1824.66
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "short_payment_deduction",
+     "invoice_id": "INV-2026-16580",
+     "amount": 92.5,
+     "evidence": "Rebajamos $92.50 por 5 unidades dañadas en la entrega (reclamo RC-624)."
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-032",
+  "scenario": "no_ref_unique_amount",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19143",
+     "amount": 8282.59
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-033",
+  "scenario": "payer_alias",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14662",
+     "amount": 6958.36
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-034",
+  "scenario": "overpayment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11918",
+     "amount": 7316.44
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 250.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-035",
+  "scenario": "early_discount",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C002",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15072",
+     "amount": 4153.85
+    },
+    {
+     "invoice_id": "INV-2026-19469",
+     "amount": 7253.55
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "early_payment_discount",
+     "invoice_id": "INV-2026-15072",
+     "amount": 83.08,
+     "evidence": ""
+    },
+    {
+     "type": "early_payment_discount",
+     "invoice_id": "INV-2026-19469",
+     "amount": 145.07,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-036",
+  "scenario": "payer_alias",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16320",
+     "amount": 6560.42
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-037",
+  "scenario": "multi_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C001",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15604",
+     "amount": 5655.96
+    },
+    {
+     "invoice_id": "INV-2026-12490",
+     "amount": 320.16
+    },
+    {
+     "invoice_id": "INV-2026-18011",
+     "amount": 3303.06
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-038",
+  "scenario": "typo_ref",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19738",
+     "amount": 2250.89
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-039",
+  "scenario": "ambiguous_amount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "two open invoices have exactly this amount and nothing identifies which one is paid",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-040",
+  "scenario": "multi_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11934",
+     "amount": 4119.75
+    },
+    {
+     "invoice_id": "INV-2026-18387",
+     "amount": 2802.68
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-041",
+  "scenario": "exact_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15627",
+     "amount": 3142.76
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-042",
+  "scenario": "partial_payment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-10369",
+     "amount": 2627.0
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-043",
+  "scenario": "group_payment",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C012",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-19014",
+     "amount": 7196.67
+    },
+    {
+     "invoice_id": "INV-2026-14561",
+     "amount": 4912.65
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-044",
+  "scenario": "credit_note",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C001",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16405",
+     "amount": 5897.62
+    },
+    {
+     "invoice_id": "INV-2026-18134",
+     "amount": 1599.39
+    }
+   ],
+   "credit_notes": [
+    {
+     "credit_note_id": "CN-2026-0412",
+     "amount": 366.43
+    }
+   ],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-045",
+  "scenario": "exact_ref",
+  "difficulty": "easy",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14717",
+     "amount": 5358.71
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-046",
+  "scenario": "early_discount",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C007",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-10994",
+     "amount": 5862.74
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "early_payment_discount",
+     "invoice_id": "INV-2026-10994",
+     "amount": 117.25,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-047",
+  "scenario": "partial_payment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-17564",
+     "amount": 3942.0
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-048",
+  "scenario": "payer_alias",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-17301",
+     "amount": 8128.44
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-049",
+  "scenario": "unearned_discount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "discount taken outside the 10-day window",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-050",
+  "scenario": "deduction",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C009",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14552",
+     "amount": 4896.88
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "short_payment_deduction",
+     "invoice_id": "INV-2026-14552",
+     "amount": 168.0,
+     "evidence": "Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-391)."
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-051",
+  "scenario": "group_payment",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C011",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-16804",
+     "amount": 7405.77
+    },
+    {
+     "invoice_id": "INV-2026-15878",
+     "amount": 3833.86
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-052",
+  "scenario": "unearned_discount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "discount taken outside the 10-day window",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-053",
+  "scenario": "overpayment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-18088",
+     "amount": 4463.38
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 1000.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-054",
+  "scenario": "payer_alias",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C008",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-15685",
+     "amount": 679.66
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-055",
+  "scenario": "credit_note",
+  "difficulty": "hard",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C005",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-11320",
+     "amount": 8016.79
+    },
+    {
+     "invoice_id": "INV-2026-12725",
+     "amount": 6028.52
+    }
+   ],
+   "credit_notes": [
+    {
+     "credit_note_id": "CN-2026-0416",
+     "amount": 555.36
+    }
+   ],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-056",
+  "scenario": "already_paid",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "references an invoice that is already paid: possible duplicate payment",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-057",
+  "scenario": "bank_fee",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C006",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-14422",
+     "amount": 4270.64
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [
+    {
+     "type": "bank_fee",
+     "invoice_id": "INV-2026-14422",
+     "amount": 15.0,
+     "evidence": ""
+    }
+   ],
+   "unapplied": 0.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-058",
+  "scenario": "ambiguous_amount",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "two open invoices have exactly this amount and nothing identifies which one is paid",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-059",
+  "scenario": "overpayment",
+  "difficulty": "medium",
+  "truth": {
+   "decision": "apply",
+   "customer_id": "C003",
+   "allocations": [
+    {
+     "invoice_id": "INV-2026-10965",
+     "amount": 8785.79
+    }
+   ],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 250.0,
+   "review_reason": "",
+   "rationale": ""
+  }
+ },
+ {
+  "payment_id": "PAY-060",
+  "scenario": "already_paid",
+  "difficulty": "review",
+  "truth": {
+   "decision": "review",
+   "customer_id": "",
+   "allocations": [],
+   "credit_notes": [],
+   "adjustments": [],
+   "unapplied": 0.0,
+   "review_reason": "references an invoice that is already paid: possible duplicate payment",
+   "rationale": ""
+  }
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "id": "PAY-001",
+  "date": "2026-11-18",
+  "amount": 707850,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Pagamos la factura INV-2026-17359. Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-938)."
+ },
+ {
+  "id": "PAY-002",
+  "date": "2026-11-19",
+  "amount": 495076,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "PAGO FACTURAS VARIAS",
+  "remittance": "Hello, please find our payment for invoices INV-2026-16909, INV-2026-10642. Total USD 4,950.76. Regards, Accounts Payable"
+ },
+ {
+  "id": "PAY-003",
+  "date": "2026-11-20",
+  "amount": 562636,
+  "payer": "SUPERMERCADOS LA SABANA SA",
+  "bank_ref": "PAGO INV-2026-17767",
+  "remittance": "Aplicamos el descuento por pronto pago según condiciones comerciales."
+ },
+ {
+  "id": "PAY-004",
+  "date": "2026-11-20",
+  "amount": 145500,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "ABONO FACTURA",
+  "remittance": "Realizamos un abono parcial de $1,455.00 a la factura INV-2026-12753, según el arreglo de pago acordado con su departamento de crédito."
+ },
+ {
+  "id": "PAY-005",
+  "date": "2026-11-16",
+  "amount": 691652,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "PAGO INV-2026-11199",
+  "remittance": null
+ },
+ {
+  "id": "PAY-006",
+  "date": "2026-11-17",
+  "amount": 34533,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "TRANSFERENCIA",
+  "remittance": null
+ },
+ {
+  "id": "PAY-007",
+  "date": "2026-11-17",
+  "amount": 666835,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "TRANSFERENCIA",
+  "remittance": null
+ },
+ {
+  "id": "PAY-008",
+  "date": "2026-11-19",
+  "amount": 542184,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Pagamos la factura INV-2026-19002. Rebajamos $96.00 por 4 unidades dañadas en la entrega (reclamo RC-266)."
+ },
+ {
+  "id": "PAY-009",
+  "date": "2026-11-18",
+  "amount": 408682,
+  "payer": "LOGISTICA CENTRAL DEL CARIBE SA",
+  "bank_ref": "PAGO + ADELANTO",
+  "remittance": "Pago de la factura INV-2026-13575. El excedente de $1,000.00 es un adelanto para el próximo pedido."
+ },
+ {
+  "id": "PAY-010",
+  "date": "2026-11-19",
+  "amount": 284439,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "PAGO INV-2026-12386",
+  "remittance": null
+ },
+ {
+  "id": "PAY-011",
+  "date": "2026-11-18",
+  "amount": 442992,
+  "payer": "SUPERMERCADOS LA SABANA SA",
+  "bank_ref": "PAGO INV-2026-14619",
+  "remittance": "Aplicamos el 2% de descuento por pronto pago."
+ },
+ {
+  "id": "PAY-012",
+  "date": "2026-11-17",
+  "amount": 113117,
+  "payer": "LOGISTICA CENTRAL DEL CARIBE SA",
+  "bank_ref": "PAGO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-013",
+  "date": "2026-11-17",
+  "amount": 602304,
+  "payer": "TECNOLOGIAS PURA VIDA SA",
+  "bank_ref": "PAGO INV-2026-14304",
+  "remittance": "Aplicamos el 2% de descuento por pronto pago."
+ },
+ {
+  "id": "PAY-014",
+  "date": "2026-11-20",
+  "amount": 285300,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "ABONO FACTURA",
+  "remittance": "Realizamos un abono parcial de $2,853.00 a la factura INV-2026-15823, según el arreglo de pago acordado con su departamento de crédito."
+ },
+ {
+  "id": "PAY-015",
+  "date": "2026-11-17",
+  "amount": 303334,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "TRF/INV-2026-17353/PROV",
+  "remittance": null
+ },
+ {
+  "id": "PAY-016",
+  "date": "2026-11-20",
+  "amount": 654380,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "INTL WIRE PAYMENT",
+  "remittance": "Payment of invoice(s) INV-2026-11126 sent by international wire. Gross amount USD 6,562.80."
+ },
+ {
+  "id": "PAY-017",
+  "date": "2026-11-16",
+  "amount": 750474,
+  "payer": "FARMACIAS VIDA PLENA SA",
+  "bank_ref": "PAGO INV-2026-11064",
+  "remittance": null
+ },
+ {
+  "id": "PAY-018",
+  "date": "2026-11-20",
+  "amount": 641249,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "SINPE PAGO PROVEEDOR",
+  "remittance": null
+ },
+ {
+  "id": "PAY-019",
+  "date": "2026-11-16",
+  "amount": 428056,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "PAGO FACTURAS VARIAS",
+  "remittance": "Estimados, adjuntamos el detalle del pago:\n- Factura INV-2026-16850: $902.74\n- Factura INV-2026-12702: $3,377.82\nTotal transferido: $4,280.56"
+ },
+ {
+  "id": "PAY-020",
+  "date": "2026-11-18",
+  "amount": 697571,
+  "payer": "GRUPO COMERCIAL PACIFICO SA",
+  "bank_ref": "PAGO PROVEEDORES GRUPO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-021",
+  "date": "2026-11-17",
+  "amount": 1107009,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "INTL WIRE PAYMENT",
+  "remittance": "Payment of invoice(s) INV-2026-19501, INV-2026-17474 sent by international wire. Gross amount USD 11,100.09."
+ },
+ {
+  "id": "PAY-022",
+  "date": "2026-11-19",
+  "amount": 672182,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "PAGO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-023",
+  "date": "2026-11-19",
+  "amount": 190889,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "INTL WIRE PAYMENT",
+  "remittance": "Payment of invoice(s) INV-2026-11533 sent by international wire. Gross amount USD 1,928.89."
+ },
+ {
+  "id": "PAY-024",
+  "date": "2026-11-16",
+  "amount": 376115,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "PAGO INV-2026-10067",
+  "remittance": null
+ },
+ {
+  "id": "PAY-025",
+  "date": "2026-11-17",
+  "amount": 1480885,
+  "payer": "GRUPO COMERCIAL PACIFICO SA",
+  "bank_ref": "PAGO PROVEEDORES GRUPO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-026",
+  "date": "2026-11-16",
+  "amount": 523074,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "PAGO FACTURAS",
+  "remittance": "Cancelamos las facturas INV-2026-14056 y INV-2026-16519, menos la nota de crédito por la devolución de mercadería de noviembre."
+ },
+ {
+  "id": "PAY-027",
+  "date": "2026-11-20",
+  "amount": 88061,
+  "payer": "LOGISTICA CENTRAL DEL CARIBE SA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Adjunto comprobante de pago Fact. #15527"
+ },
+ {
+  "id": "PAY-028",
+  "date": "2026-11-20",
+  "amount": 653792,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Payment for invoice 18173, thank you."
+ },
+ {
+  "id": "PAY-029",
+  "date": "2026-11-19",
+  "amount": 46195,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Adjunto comprobante de pago Fact. #15773"
+ },
+ {
+  "id": "PAY-030",
+  "date": "2026-11-18",
+  "amount": 698382,
+  "payer": "LOGISTICA CENTRAL DEL CARIBE SA",
+  "bank_ref": "PAGO FACTURAS",
+  "remittance": "Cancelamos las facturas INV-2026-14709 y INV-2026-12119, menos la nota de crédito por la devolución de mercadería de septiembre."
+ },
+ {
+  "id": "PAY-031",
+  "date": "2026-11-16",
+  "amount": 173216,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Pagamos la factura INV-2026-16580. Rebajamos $92.50 por 5 unidades dañadas en la entrega (reclamo RC-624)."
+ },
+ {
+  "id": "PAY-032",
+  "date": "2026-11-19",
+  "amount": 828259,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "SINPE PAGO PROVEEDOR",
+  "remittance": null
+ },
+ {
+  "id": "PAY-033",
+  "date": "2026-11-17",
+  "amount": 695836,
+  "payer": "LOG CENTRAL CARIBE",
+  "bank_ref": "PAGO PROVEEDORES",
+  "remittance": null
+ },
+ {
+  "id": "PAY-034",
+  "date": "2026-11-17",
+  "amount": 756644,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "PAGO + ADELANTO",
+  "remittance": "Pago de la factura INV-2026-11918. El excedente de $250.00 es un adelanto para el próximo pedido."
+ },
+ {
+  "id": "PAY-035",
+  "date": "2026-11-16",
+  "amount": 1117925,
+  "payer": "SUPERMERCADOS LA SABANA SA",
+  "bank_ref": "PAGO INV-2026-15072 INV-2026-19469",
+  "remittance": null
+ },
+ {
+  "id": "PAY-036",
+  "date": "2026-11-16",
+  "amount": 656042,
+  "payer": "BAHIA SERENA HOTEL",
+  "bank_ref": "PAGO PROVEEDORES",
+  "remittance": null
+ },
+ {
+  "id": "PAY-037",
+  "date": "2026-11-17",
+  "amount": 927918,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "PAGO FACTURAS VARIAS",
+  "remittance": "Estimados, adjuntamos el detalle del pago:\n- Factura INV-2026-15604: $5,655.96\n- Factura INV-2026-12490: $320.16\n- Factura INV-2026-18011: $3,303.06\nTotal transferido: $9,279.18"
+ },
+ {
+  "id": "PAY-038",
+  "date": "2026-11-16",
+  "amount": 225089,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Adjunto comprobante de pago Fact. #19783"
+ },
+ {
+  "id": "PAY-039",
+  "date": "2026-11-17",
+  "amount": 332055,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "TRANSFERENCIA",
+  "remittance": null
+ },
+ {
+  "id": "PAY-040",
+  "date": "2026-11-17",
+  "amount": 692243,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "PAGO FACTURAS VARIAS",
+  "remittance": "Estimados, adjuntamos el detalle del pago:\n- Factura INV-2026-11934: $4,119.75\n- Factura INV-2026-18387: $2,802.68\nTotal transferido: $6,922.43"
+ },
+ {
+  "id": "PAY-041",
+  "date": "2026-11-19",
+  "amount": 314276,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "TRF/INV-2026-15627/PROV",
+  "remittance": null
+ },
+ {
+  "id": "PAY-042",
+  "date": "2026-11-17",
+  "amount": 262700,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "ABONO FACTURA",
+  "remittance": "Realizamos un abono parcial de $2,627.00 a la factura INV-2026-10369, según el arreglo de pago acordado con su departamento de crédito."
+ },
+ {
+  "id": "PAY-043",
+  "date": "2026-11-20",
+  "amount": 1210932,
+  "payer": "GRUPO COMERCIAL PACIFICO SA",
+  "bank_ref": "PAGO PROVEEDORES GRUPO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-044",
+  "date": "2026-11-19",
+  "amount": 713058,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "PAGO FACTURAS",
+  "remittance": "Cancelamos las facturas INV-2026-16405 y INV-2026-18134, menos la nota de crédito por la devolución de mercadería de octubre."
+ },
+ {
+  "id": "PAY-045",
+  "date": "2026-11-20",
+  "amount": 535871,
+  "payer": "AGROEXPORTADORA TIERRA FERTIL SA",
+  "bank_ref": "CANCELACION INV-2026-14717",
+  "remittance": null
+ },
+ {
+  "id": "PAY-046",
+  "date": "2026-11-19",
+  "amount": 574549,
+  "payer": "TECNOLOGIAS PURA VIDA SA",
+  "bank_ref": "PAGO INV-2026-10994",
+  "remittance": "Aplicamos el descuento por pronto pago según condiciones comerciales."
+ },
+ {
+  "id": "PAY-047",
+  "date": "2026-11-19",
+  "amount": 394200,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "ABONO FACTURA",
+  "remittance": "Realizamos un abono parcial de $3,942.00 a la factura INV-2026-17564, según el arreglo de pago acordado con su departamento de crédito."
+ },
+ {
+  "id": "PAY-048",
+  "date": "2026-11-20",
+  "amount": 812844,
+  "payer": "FERRET EL ROBLE",
+  "bank_ref": "PAGO PROVEEDORES",
+  "remittance": null
+ },
+ {
+  "id": "PAY-049",
+  "date": "2026-11-18",
+  "amount": 300948,
+  "payer": "FARMACIAS VIDA PLENA SA",
+  "bank_ref": "PAGO INV-2026-12987",
+  "remittance": "Aplicamos el 2% de descuento por pronto pago."
+ },
+ {
+  "id": "PAY-050",
+  "date": "2026-11-19",
+  "amount": 472888,
+  "payer": "LOGISTICA CENTRAL DEL CARIBE SA",
+  "bank_ref": "PAGO FACTURA",
+  "remittance": "Pagamos la factura INV-2026-14552. Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-391)."
+ },
+ {
+  "id": "PAY-051",
+  "date": "2026-11-19",
+  "amount": 1123963,
+  "payer": "GRUPO COMERCIAL PACIFICO SA",
+  "bank_ref": "PAGO PROVEEDORES GRUPO",
+  "remittance": null
+ },
+ {
+  "id": "PAY-052",
+  "date": "2026-11-16",
+  "amount": 864681,
+  "payer": "SUPERMERCADOS LA SABANA SA",
+  "bank_ref": "PAGO INV-2026-19652",
+  "remittance": "Aplicamos el 2% de descuento por pronto pago."
+ },
+ {
+  "id": "PAY-053",
+  "date": "2026-11-20",
+  "amount": 546338,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "PAGO + ADELANTO",
+  "remittance": "Pago de la factura INV-2026-18088. El excedente de $1,000.00 es un adelanto para el próximo pedido."
+ },
+ {
+  "id": "PAY-054",
+  "date": "2026-11-18",
+  "amount": 67966,
+  "payer": "AGROEXP TIERRA FERTIL",
+  "bank_ref": "PAGO PROVEEDORES",
+  "remittance": null
+ },
+ {
+  "id": "PAY-055",
+  "date": "2026-11-17",
+  "amount": 1348995,
+  "payer": "HOTEL BAHIA SERENA SRL",
+  "bank_ref": "PAGO FACTURAS",
+  "remittance": "Cancelamos las facturas INV-2026-11320 y INV-2026-12725, menos la nota de crédito por la devolución de mercadería de noviembre."
+ },
+ {
+  "id": "PAY-056",
+  "date": "2026-11-18",
+  "amount": 622376,
+  "payer": "DISTRIBUIDORA ALIMENTOS DEL VALLE SA",
+  "bank_ref": "PAGO INV-2026-18758",
+  "remittance": null
+ },
+ {
+  "id": "PAY-057",
+  "date": "2026-11-20",
+  "amount": 425564,
+  "payer": "CONSTRUCTORA MONTES DEL SUR SA",
+  "bank_ref": "INTL WIRE PAYMENT",
+  "remittance": "Payment of invoice(s) INV-2026-14422 sent by international wire. Gross amount USD 4,270.64."
+ },
+ {
+  "id": "PAY-058",
+  "date": "2026-11-16",
+  "amount": 446802,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "TRANSFERENCIA",
+  "remittance": null
+ },
+ {
+  "id": "PAY-059",
+  "date": "2026-11-16",
+  "amount": 903579,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "PAGO + ADELANTO",
+  "remittance": "Pago de la factura INV-2026-10965. El excedente de $250.00 es un adelanto para el próximo pedido."
+ },
+ {
+  "id": "PAY-060",
+  "date": "2026-11-20",
+  "amount": 41211,
+  "payer": "FERRETERIA EL ROBLE LTDA",
+  "bank_ref": "PAGO INV-2026-16864",
+  "remittance": null
+ }
+]

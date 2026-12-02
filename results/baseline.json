@@ -1,0 +1,1827 @@
+{
+ "matcher": "baseline",
+ "model": null,
+ "effort": null,
+ "max_attempts": 3,
+ "run_at": "2026-12-02 16:05",
+ "payments": 60,
+ "correct": 32,
+ "wrong": 0,
+ "deferred": 28,
+ "auto_applied_correctly": 20,
+ "should_auto_apply": 48,
+ "total_cost_usd": null,
+ "cache_read_tokens": 0,
+ "rows": [
+  {
+   "payment_id": "PAY-001",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 168.00",
+    "rationale": "payment differs from referenced invoices by 168.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-002",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16909",
+      "amount": 3202.95
+     },
+     {
+      "invoice_id": "INV-2026-10642",
+      "amount": 1747.81
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-003",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C002",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17767",
+      "amount": 5741.18
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-17767",
+      "amount": 114.82,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "early-payment discount within terms"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-004",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 4,366.34",
+    "rationale": "payment differs from referenced invoices by 4,366.34"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-005",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11199",
+      "amount": 6916.52
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-006",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "2 open invoices match the amount",
+    "rationale": "2 open invoices match the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-007",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "2 open invoices match the amount",
+    "rationale": "2 open invoices match the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-008",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 96.00",
+    "rationale": "payment differs from referenced invoices by 96.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-009",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -1,000.00",
+    "rationale": "payment differs from referenced invoices by -1,000.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-010",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "a referenced invoice is already paid (possible duplicate payment)",
+    "rationale": "a referenced invoice is already paid (possible duplicate payment)"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-011",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 90.41",
+    "rationale": "payment differs from referenced invoices by 90.41"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-012",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11271",
+      "amount": 1131.17
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "unique open invoice with the exact amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-013",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 122.92",
+    "rationale": "payment differs from referenced invoices by 122.92"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-014",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 2,852.87",
+    "rationale": "payment differs from referenced invoices by 2,852.87"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-015",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17353",
+      "amount": 3033.34
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-016",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11126",
+      "amount": 6562.8
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-11126",
+      "amount": 19.0,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "short by 19.00: bank fee"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-017",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C004",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11064",
+      "amount": 7657.9
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-11064",
+      "amount": 153.16,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "early-payment discount within terms"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-018",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15140",
+      "amount": 6412.49
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "unique open invoice with the exact amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-019",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16850",
+      "amount": 902.74
+     },
+     {
+      "invoice_id": "INV-2026-12702",
+      "amount": 3377.82
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-020",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "no open invoice matches the amount",
+    "rationale": "no open invoice matches the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-021",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19501",
+      "amount": 7043.06
+     },
+     {
+      "invoice_id": "INV-2026-17474",
+      "amount": 4057.03
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-19501",
+      "amount": 30.0,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "short by 30.00: bank fee"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-022",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19388",
+      "amount": 6721.82
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "unique open invoice with the exact amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-023",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11533",
+      "amount": 1928.89
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-11533",
+      "amount": 20.0,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "short by 20.00: bank fee"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-024",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "a referenced invoice is already paid (possible duplicate payment)",
+    "rationale": "a referenced invoice is already paid (possible duplicate payment)"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-025",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "no open invoice matches the amount",
+    "rationale": "no open invoice matches the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-026",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 275.90",
+    "rationale": "payment differs from referenced invoices by 275.90"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-027",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 2,934.42",
+    "rationale": "payment differs from referenced invoices by 2,934.42"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-028",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -2,503.35",
+    "rationale": "payment differs from referenced invoices by -2,503.35"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-029",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 1,235.61",
+    "rationale": "payment differs from referenced invoices by 1,235.61"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-030",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 125.83",
+    "rationale": "payment differs from referenced invoices by 125.83"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-031",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 92.50",
+    "rationale": "payment differs from referenced invoices by 92.50"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-032",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19143",
+      "amount": 8282.59
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "unique open invoice with the exact amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-033",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payer not recognized and no invoice references",
+    "rationale": "payer not recognized and no invoice references"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-034",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -250.00",
+    "rationale": "payment differs from referenced invoices by -250.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-035",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C002",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15072",
+      "amount": 4153.85
+     },
+     {
+      "invoice_id": "INV-2026-19469",
+      "amount": 7253.55
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-15072",
+      "amount": 83.08,
+      "evidence": ""
+     },
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-19469",
+      "amount": 145.07,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "early-payment discount within terms"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-036",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payer not recognized and no invoice references",
+    "rationale": "payer not recognized and no invoice references"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-037",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15604",
+      "amount": 5655.96
+     },
+     {
+      "invoice_id": "INV-2026-12490",
+      "amount": 320.16
+     },
+     {
+      "invoice_id": "INV-2026-18011",
+      "amount": 3303.06
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-038",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -1,566.37",
+    "rationale": "payment differs from referenced invoices by -1,566.37"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-039",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "2 open invoices match the amount",
+    "rationale": "2 open invoices match the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-040",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11934",
+      "amount": 4119.75
+     },
+     {
+      "invoice_id": "INV-2026-18387",
+      "amount": 2802.68
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-041",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15627",
+      "amount": 3142.76
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-042",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 3,940.40",
+    "rationale": "payment differs from referenced invoices by 3,940.40"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-043",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "no open invoice matches the amount",
+    "rationale": "no open invoice matches the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-044",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 366.43",
+    "rationale": "payment differs from referenced invoices by 366.43"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-045",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14717",
+      "amount": 5358.71
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "references match the payment exactly"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-046",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C007",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-10994",
+      "amount": 5862.74
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-10994",
+      "amount": 117.25,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "early-payment discount within terms"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-047",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 3,941.35",
+    "rationale": "payment differs from referenced invoices by 3,941.35"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-048",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payer not recognized and no invoice references",
+    "rationale": "payer not recognized and no invoice references"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-049",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 61.42",
+    "rationale": "payment differs from referenced invoices by 61.42"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-050",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 168.00",
+    "rationale": "payment differs from referenced invoices by 168.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-051",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "no open invoice matches the amount",
+    "rationale": "no open invoice matches the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-052",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 176.47",
+    "rationale": "payment differs from referenced invoices by 176.47"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-053",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -1,000.00",
+    "rationale": "payment differs from referenced invoices by -1,000.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-054",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payer not recognized and no invoice references",
+    "rationale": "payer not recognized and no invoice references"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-055",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by 555.36",
+    "rationale": "payment differs from referenced invoices by 555.36"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-056",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "a referenced invoice is already paid (possible duplicate payment)",
+    "rationale": "a referenced invoice is already paid (possible duplicate payment)"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-057",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14422",
+      "amount": 4270.64
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-14422",
+      "amount": 15.0,
+      "evidence": ""
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "short by 15.00: bank fee"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-058",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "2 open invoices match the amount",
+    "rationale": "2 open invoices match the amount"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-059",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "review",
+   "outcome": "deferred",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "payment differs from referenced invoices by -250.00",
+    "rationale": "payment differs from referenced invoices by -250.00"
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-060",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 0.0,
+   "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": null,
+   "decision": {
+    "decision": "review",
+    "customer_id": "",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "a referenced invoice is already paid (possible duplicate payment)",
+    "rationale": "a referenced invoice is already paid (possible duplicate payment)"
+   },
+   "rejected": []
+  }
+ ]
+}

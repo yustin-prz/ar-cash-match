@@ -1,0 +1,2047 @@
+{
+ "matcher": "claude",
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "max_attempts": 3,
+ "run_at": "2026-12-02 16:11",
+ "payments": 60,
+ "correct": 60,
+ "wrong": 0,
+ "deferred": 0,
+ "auto_applied_correctly": 48,
+ "should_auto_apply": 48,
+ "total_cost_usd": 0.7942,
+ "cache_read_tokens": 646109,
+ "rows": [
+  {
+   "payment_id": "PAY-001",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.85,
+   "usage": {
+    "input_tokens": 171,
+    "output_tokens": 405,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 10951
+   },
+   "cost_usd": 0.063539,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17359",
+      "amount": 7246.5
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "short_payment_deduction",
+      "invoice_id": "INV-2026-17359",
+      "amount": 168.0,
+      "evidence": "Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-938)."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches Ferretería El Roble (C003). The remittance names INV-2026-17359, which is open at 7,246.50. The payment of 7,078.50 is short by exactly 168.00. The customer explicitly explains that amount as a deduction for 7 units damaged on delivery (claim RC-938). The posting balances: 7,246.50 - 168.00 = 7,078.50."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-002",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.93,
+   "usage": {
+    "input_tokens": 176,
+    "output_tokens": 285,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.008594200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16909",
+      "amount": 3202.95
+     },
+     {
+      "invoice_id": "INV-2026-10642",
+      "amount": 1747.81
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C003 Ferretería El Roble Ltda. The remittance names INV-2026-16909 (open 3,202.95) and INV-2026-10642 (open 1,747.81). Both are open C003 invoices, and together they total exactly 4,950.76, the payment amount. Both invoices are settled in full, with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-003",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.44,
+   "usage": {
+    "input_tokens": 146,
+    "output_tokens": 429,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0113542,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C002",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17767",
+      "amount": 5741.18
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-17767",
+      "amount": 114.82,
+      "evidence": "Aplicamos el descuento por pronto pago según condiciones comerciales."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C002 (Supermercados La Sabana S.A.), whose terms are 2% 10 days, net 30. The bank reference names INV-2026-17767, issued 2026-11-18 with an open balance of 5,741.18. The value date of 2026-11-20 is 2 days after issue, inside the 10-day discount window. A 2% discount is 114.82, and 5,741.18 - 114.82 = 5,626.36, which equals the payment exactly. The remittance states the discount was taken."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-004",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.86,
+   "usage": {
+    "input_tokens": 176,
+    "output_tokens": 238,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007654200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-12753",
+      "amount": 1455.0
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "Payer matches C008 (Agroexportadora Tierra Fértil S.A.). The remittance explicitly states a partial payment of $1,455.00 on INV-2026-12753, which is an open C008 invoice with a balance of 5,821.34, under an agreed payment arrangement. The full amount is applied as a partial allocation to that invoice, leaving a remaining balance of 4,366.34. No discounts, fees or credit notes apply."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-005",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.6,
+   "usage": {
+    "input_tokens": 134,
+    "output_tokens": 167,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.006066200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11199",
+      "amount": 6916.52
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C001 exactly. The bank reference cites INV-2026-11199, which is an open C001 invoice with a balance of 6,916.52. That equals the payment amount exactly, so the payment fully settles this invoice."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-006",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.95,
+   "usage": {
+    "input_tokens": 119,
+    "output_tokens": 367,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.010006200000000002,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C005",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Ambiguous application: the payment of USD 345.33 exactly matches two open C005 invoices, INV-2026-11359 and INV-2026-12472. There is no remittance or reference to show which one is being paid.",
+    "rationale": "The payer is identified as Hotel Bahía Serena S.R.L. (C005) from its known bank name. The amount, USD 345.33, equals the open balance of two invoices: INV-2026-11359 (issued 2026-10-02) and INV-2026-12472 (issued 2026-10-13). The bank reference is generic ('TRANSFERENCIA') and no remittance advice was received, so nothing distinguishes between the two. The payment should be routed to a human, who can confirm with the customer which invoice it settles."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-007",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.94,
+   "usage": {
+    "input_tokens": 126,
+    "output_tokens": 381,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0103142,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C006",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Ambiguous application: the payment of USD 6,668.35 exactly matches two open C006 invoices, INV-2026-13822 (PO-459281) and INV-2026-13800 (PO-449749). There is no remittance and the bank reference is only 'TRANSFERENCIA', so nothing indicates which invoice is being paid.",
+    "rationale": "The payer name matches C006, Constructora Montes del Sur S.A. The amount exactly equals the open balance of two of its invoices, INV-2026-13822 (due 2026-11-14) and INV-2026-13800 (due 2026-12-31). Without a remittance, invoice number or PO, either application fits equally. Choosing the older invoice would be an assumption, so this goes to a human to confirm with the customer."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-008",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.16,
+   "usage": {
+    "input_tokens": 170,
+    "output_tokens": 423,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0113302,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19002",
+      "amount": 5517.84
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "short_payment_deduction",
+      "invoice_id": "INV-2026-19002",
+      "amount": 96.0,
+      "evidence": "Rebajamos $96.00 por 4 unidades dañadas en la entrega (reclamo RC-266)."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C005, Hotel Bahía Serena. The remittance names INV-2026-19002, which has an open balance of 5,517.84. The payment is 96.00 short, and the remittance explicitly attributes this to 4 damaged units (claim RC-266), so it is recorded as a short-payment deduction. Check: 5,517.84 - 96.00 = 5,421.84."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-009",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.44,
+   "usage": {
+    "input_tokens": 167,
+    "output_tokens": 218,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007218200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-13575",
+      "amount": 3086.82
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 1000.0,
+    "review_reason": "",
+    "rationale": "Payer matches C009 (Logística Central del Caribe). The remittance names INV-2026-13575, which has an open balance of 3,086.82, so that invoice is settled in full. The customer explicitly describes the 1,000.00 excess as an advance for the next order, so it is left unapplied on account. Check: 3,086.82 + 1,000.00 = 4,086.82."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-010",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.46,
+   "usage": {
+    "input_tokens": 129,
+    "output_tokens": 325,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.009206200000000001,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C008",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Possible duplicate payment: the payment references only INV-2026-12386, which is already fully paid.",
+    "rationale": "The payer matches C008 (Agroexportadora Tierra Fértil S.A.). The reference INV-2026-12386 is a C008 invoice for USD 2,844.39, which exactly equals the payment amount, but its open balance is 0.00. No open C008 invoice or combination is clearly identified by the reference, and no remittance was received. Because the payment references only an already-paid invoice, it should be routed to review as a possible duplicate."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-011",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.91,
+   "usage": {
+    "input_tokens": 141,
+    "output_tokens": 475,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.012254200000000002,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C002",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Unearned early-payment discount: the customer deducted 2% (USD 90.41) on INV-2026-14619, but the payment is outside the 10-day discount window. This is a collections dispute, not a deduction.",
+    "rationale": "The payer matches C002 (Supermercados La Sabana, terms 2% 10 days, net 30). The bank reference is INV-2026-14619 (open balance USD 4,520.33). The payment of USD 4,429.92 equals 4,520.33 less 2% (90.41), and the remittance says a 2% early-payment discount was applied. However, the invoice was issued 2026-10-14 and the value date is 2026-11-18, 35 days later. That is well outside the 10-day discount window, so the discount was not earned and the case is routed to collections review."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-012",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 7.37,
+   "usage": {
+    "input_tokens": 121,
+    "output_tokens": 477,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.012214200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11271",
+      "amount": 1131.17
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C009 (Logística Central del Caribe S.A.). There is no remittance, but USD 1,131.17 exactly matches the open balance of INV-2026-11271 (PO-411458, due 2026-10-16). No other combination of C009's open invoices or its credit note gives this amount, so the match is unambiguous."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-013",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.86,
+   "usage": {
+    "input_tokens": 142,
+    "output_tokens": 424,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0112382,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C007",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Unearned early-payment discount: the customer deducted 2% (USD 122.92) on INV-2026-14304, but the payment value date (2026-11-17) is 27 days after the invoice issue date (2026-10-21), outside the 10-day discount window. This is a collections dispute.",
+    "rationale": "The payer is Tecnologías Pura Vida S.A. (C007, terms 2% 10 days, net 30), and the reference is INV-2026-14304 (open balance USD 6,145.96). The payment of USD 6,023.04 equals the invoice less 2% (USD 122.92), and the remittance says the 2% prompt-payment discount was applied. The discount window ended on 2026-10-31, so the discount was not earned and cannot be posted as an adjustment. Routing to review."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-014",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.76,
+   "usage": {
+    "input_tokens": 171,
+    "output_tokens": 235,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0075742000000000006,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15823",
+      "amount": 2853.0
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C003 Ferretería El Roble Ltda. exactly. The remittance explicitly states a partial payment of $2,853.00 on INV-2026-15823, which is an open C003 invoice (open balance 5,705.87), under an agreed payment arrangement. So the full 2,853.00 is allocated as a partial payment, leaving 2,852.87 open on the invoice. No discount, deduction or credit note is involved."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-015",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.01,
+   "usage": {
+    "input_tokens": 128,
+    "output_tokens": 185,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.006402200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17353",
+      "amount": 3033.34
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C003 (Ferretería El Roble Ltda.) exactly. The bank reference cites INV-2026-17353, which is a C003 invoice with an open balance of 3,033.34. That equals the payment amount exactly, so this is a full settlement with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-016",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 6.04,
+   "usage": {
+    "input_tokens": 160,
+    "output_tokens": 535,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.013530200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11126",
+      "amount": 6562.8
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-11126",
+      "amount": 19.0,
+      "evidence": "Payment of invoice(s) INV-2026-11126 sent by international wire. Gross amount USD 6,562.80."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C005, Hotel Bahia Serena SRL. The remittance names INV-2026-11126, which is open at USD 6,562.80, and states that exact gross amount. The USD 19.00 shortfall fits an intermediary charge on an international wire: it is under the USD 50.00 limit, and nothing else explains it (C005 is on net 30 with no discount terms), so it is booked as a bank fee. Check: 6,562.80 - 19.00 = 6,543.80."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-017",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.83,
+   "usage": {
+    "input_tokens": 123,
+    "output_tokens": 514,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0129622,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C004",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11064",
+      "amount": 7657.9
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-11064",
+      "amount": 153.16,
+      "evidence": "2% 10-day terms; invoice issued 2026-11-14, payment value date 2026-11-16 (2 days, within window); 2% of 7,657.90 = 153.16"
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C004 Farmacias Vida Plena by bank name, and the bank reference cites the open invoice INV-2026-11064 (7,657.90). The customer has 2%/10-day terms and paid 2 days after the invoice date. The payment of 7,504.74 equals the invoice less a 2% discount (153.16, rounded to the cent). The full invoice is allocated with an earned early payment discount, so the posting balances."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-018",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 8.6,
+   "usage": {
+    "input_tokens": 127,
+    "output_tokens": 904,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0207782,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15140",
+      "amount": 6412.49
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches Hotel Bahía Serena S.R.L. (C005). No remittance was received, but the amount exactly matches the full open balance of INV-2026-15140 (USD 6,412.49, due 2026-11-19). No other combination of C005's open items, with or without credit note CN-2026-0416, reproduces this amount. The invoice is settled in full with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-019",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.65,
+   "usage": {
+    "input_tokens": 192,
+    "output_tokens": 236,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0076782000000000005,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16850",
+      "amount": 902.74
+     },
+     {
+      "invoice_id": "INV-2026-12702",
+      "amount": 3377.82
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches Hotel Bahía Serena S.R.L. (C005). The remittance lists two open C005 invoices, each paid at its full open balance: INV-2026-16850 (902.74) and INV-2026-12702 (3,377.82). Together they total 4,280.56, exactly the payment amount, so no adjustments or unapplied amount are needed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-020",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 20.96,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 2493,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.052574199999999995,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C010",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17053",
+      "amount": 6079.0
+     },
+     {
+      "invoice_id": "INV-2026-12243",
+      "amount": 896.71
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is the parent company Grupo Comercial Pacífico (C010), which may pay its subsidiaries' invoices. No remittance was received, so I searched open items across the C010/C011/C012 group for combinations equal to USD 6,975.71. The only exact match found is C011 INV-2026-17053 (6,079.00) plus C012 INV-2026-12243 (896.71) = 6,975.71. No single item or other pair matches, and the triple and four-item combinations checked do not match either. Both invoices are applied in full with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-021",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.61,
+   "usage": {
+    "input_tokens": 180,
+    "output_tokens": 495,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0128102,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19501",
+      "amount": 7043.06
+     },
+     {
+      "invoice_id": "INV-2026-17474",
+      "amount": 4057.03
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-19501",
+      "amount": 30.0,
+      "evidence": "Payment of invoice(s) INV-2026-19501, INV-2026-17474 sent by international wire. Gross amount USD 11,100.09."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches the known bank name for C001. The two referenced invoices are open and total 7,043.06 + 4,057.03 = 11,100.09, which equals the gross amount stated in the remittance. The amount received is 11,070.09, a shortfall of 30.00. The payment came by international wire and the customer gives no other reason for the difference. The 30.00 is within the USD 50.00 bank-fee limit, so it is recorded as a bank fee. Check: 11,100.09 - 30.00 = 11,070.09."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-022",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 6.02,
+   "usage": {
+    "input_tokens": 121,
+    "output_tokens": 610,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0148742,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19388",
+      "amount": 6721.82
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches Agroexportadora Tierra Fértil S.A. (C008) exactly. No remittance was received, but the payment of USD 6,721.82 exactly matches the open balance of INV-2026-19388 (PO-492767). This invoice was due 2026-10-27 and is the oldest open item with that amount. No other single open item matches, and no simple combination of open items or the open credit note reaches this amount, so the payment fully settles this invoice."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-023",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.3,
+   "usage": {
+    "input_tokens": 161,
+    "output_tokens": 466,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0121542,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11533",
+      "amount": 1928.89
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-11533",
+      "amount": 20.0,
+      "evidence": "Payment of invoice(s) INV-2026-11533 sent by international wire. Gross amount USD 1,928.89."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C003 (Ferretería El Roble), and the remittance names INV-2026-11533, which has an open balance of 1,928.89. The remittance states a gross amount of 1,928.89 sent by international wire, but 1,908.89 was received. The 20.00 shortfall is consistent with intermediary bank charges and is under the 50.00 limit. C003 is on net 30 with no discount terms, and nothing else explains the gap, so it is recorded as a bank fee. Check: 1,928.89 - 20.00 = 1,908.89."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-024",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.35,
+   "usage": {
+    "input_tokens": 128,
+    "output_tokens": 298,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0086622,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C006",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Possible duplicate payment: the payment references only INV-2026-10067, which is already fully paid.",
+    "rationale": "The payer matches C006 (Constructora Montes del Sur S.A.). The reference INV-2026-10067 belongs to C006 and its amount (3,761.15) matches the payment exactly, but the invoice already has a 0.00 open balance. No open C006 invoice or combination is indicated as an alternative, and no remittance advice was received. This should be routed to review as a possible duplicate payment."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-025",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 10.13,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 1139,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0254942,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C011",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-13780",
+      "amount": 8046.52
+     },
+     {
+      "invoice_id": "INV-2026-16233",
+      "amount": 6762.33
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is the parent company Grupo Comercial Pacífico (C010), which may pay its subsidiaries' invoices. No remittance was received. The amount of 14,808.85 exactly matches two open invoices of subsidiary Pacífico Retail (C011): INV-2026-13780 (8,046.52) and INV-2026-16233 (6,762.33). Within the Pacífico group, no other single item and no other pair sums to this amount. Combinations of three or more items were not checked exhaustively, but an exact two-invoice match is strong evidence. Both invoices are settled in full with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-026",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.2,
+   "usage": {
+    "input_tokens": 177,
+    "output_tokens": 347,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0098382,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14056",
+      "amount": 3944.36
+     },
+     {
+      "invoice_id": "INV-2026-16519",
+      "amount": 1562.28
+     }
+    ],
+    "credit_notes": [
+     {
+      "credit_note_id": "CN-2026-0407",
+      "amount": 275.9
+     }
+    ],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C008 (Agroexportadora Tierra Fértil). The remittance settles INV-2026-14056 (3,944.36) and INV-2026-16519 (1,562.28), which total 5,506.64. It nets the November merchandise-return credit note CN-2026-0407 (275.90). 5,506.64 - 275.90 = 5,230.74, which equals the payment exactly."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-027",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.9,
+   "usage": {
+    "input_tokens": 139,
+    "output_tokens": 336,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.009466200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15572",
+      "amount": 880.61
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C009 Logística Central del Caribe. The remittance cites #15527, but INV-2026-15527 is 3,815.03. The payment of 880.61 exactly matches the open balance of C009's INV-2026-15572, and no other C009 open item has that amount. This indicates the customer swapped digits (15572 → 15527), so INV-2026-15572 is applied in full."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-028",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.47,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 397,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0106542,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-18137",
+      "amount": 6537.92
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches Hotel Bahía Serena (C005). The remittance cites invoice 18173, which has an open balance of 4,034.57 and does not match the payment. The payment of 6,537.92 exactly matches the open balance of INV-2026-18137 (PO-400608), and 18173 is 18137 with the last two digits swapped. That points to a transposed invoice number, so the full payment is applied to INV-2026-18137."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-029",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.32,
+   "usage": {
+    "input_tokens": 139,
+    "output_tokens": 347,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0096862,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15737",
+      "amount": 461.95
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C008's known bank name. The remittance cites #15773, but INV-2026-15773 is open for 1,697.56, while INV-2026-15737 is open for exactly 461.95. The reference looks like a swapped-digit typo, and the exact amount match confirms INV-2026-15737. It is fully settled and the posting balances with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-030",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.3,
+   "usage": {
+    "input_tokens": 177,
+    "output_tokens": 358,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.010058200000000002,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14709",
+      "amount": 1353.86
+     },
+     {
+      "invoice_id": "INV-2026-12119",
+      "amount": 5755.79
+     }
+    ],
+    "credit_notes": [
+     {
+      "credit_note_id": "CN-2026-0405",
+      "amount": 125.83
+     }
+    ],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C009, Logística Central del Caribe, by its known bank name. The remittance settles INV-2026-14709 (1,353.86) and INV-2026-12119 (5,755.79), which total 7,109.65. It nets the September merchandise-return credit note CN-2026-0405 (125.83). 7,109.65 - 125.83 = 6,983.82, which equals the payment exactly."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-031",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.11,
+   "usage": {
+    "input_tokens": 176,
+    "output_tokens": 415,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.011194200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16580",
+      "amount": 1824.66
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "short_payment_deduction",
+      "invoice_id": "INV-2026-16580",
+      "amount": 92.5,
+      "evidence": "Rebajamos $92.50 por 5 unidades dañadas en la entrega (reclamo RC-624)."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C008, Agroexportadora Tierra Fértil. The remittance names INV-2026-16580, which has an open balance of 1,824.66. The 92.50 shortfall is explicitly explained as damaged goods under claim RC-624, so it is posted as a short-payment deduction: 1,824.66 - 92.50 = 1,732.16."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-032",
+   "scenario": "no_ref_unique_amount",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.84,
+   "usage": {
+    "input_tokens": 128,
+    "output_tokens": 557,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0138422,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19143",
+      "amount": 8282.59
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C003 (Ferretería El Roble Ltda.), and no remittance was received. The amount of USD 8,282.59 exactly matches the open balance of INV-2026-19143 (PO-422979, due 2026-11-21). No pair of C003's other open items sums to this amount, so the single exact match is strong evidence. The invoice is settled in full."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-033",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 8.37,
+   "usage": {
+    "input_tokens": 120,
+    "output_tokens": 848,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0196302,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14662",
+      "amount": 6958.36
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer 'LOG CENTRAL CARIBE' is a truncated, abbreviated form of Logística Central del Caribe S.A. (C009). No remittance was received, but the payment of USD 6,958.36 exactly matches the open balance of C009 invoice INV-2026-14662 (issued 2026-10-15, due 2026-11-14). No other combination of C009 open items gives that amount. The invoice is applied in full with no adjustments or unapplied cash."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-034",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.87,
+   "usage": {
+    "input_tokens": 159,
+    "output_tokens": 289,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.008606200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11918",
+      "amount": 7316.44
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 250.0,
+    "review_reason": "",
+    "rationale": "The payer matches C005's known bank name, Hotel Bahia Serena SRL. The remittance references INV-2026-11918, a C005 invoice with an open balance of 7,316.44. The payment of 7,566.44 exceeds that balance by exactly 250.00, which the customer states is an advance for the next order, so it is left unapplied on account. Check: 7,316.44 + 250.00 = 7,566.44."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-035",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.38,
+   "usage": {
+    "input_tokens": 133,
+    "output_tokens": 626,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.015242200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C002",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15072",
+      "amount": 4153.85
+     },
+     {
+      "invoice_id": "INV-2026-19469",
+      "amount": 7253.55
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-15072",
+      "amount": 83.08,
+      "evidence": "2% of 4,153.85 = 83.08; issued 2026-11-14, paid 2026-11-16, within the 10-day window"
+     },
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-19469",
+      "amount": 145.07,
+      "evidence": "2% of 7,253.55 = 145.07; issued 2026-11-13, paid 2026-11-16, within the 10-day window"
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C002, Supermercados La Sabana, whose terms are 2% 10 days, net 30. Both referenced invoices are open and belong to C002, and together total 11,407.40. The shortfall of 228.15 is exactly 2% of that total. The value date (2026-11-16) is within 10 days of both issue dates (11-13 and 11-14), so the early payment discount was earned. The posting balances: 11,407.40 - 228.15 = 11,179.25."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-036",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 7.3,
+   "usage": {
+    "input_tokens": 120,
+    "output_tokens": 639,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0154502,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16320",
+      "amount": 6560.42
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer 'BAHIA SERENA HOTEL' is a reordered form of C005's known bank name, HOTEL BAHIA SERENA SRL. The USD 6,560.42 payment exactly matches the open balance of C005 invoice INV-2026-16320 (PO-479008). No other C005 open invoice has this amount, and no plausible combination of C005 items reproduces it. Applying in full with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-037",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.87,
+   "usage": {
+    "input_tokens": 223,
+    "output_tokens": 299,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.009062200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15604",
+      "amount": 5655.96
+     },
+     {
+      "invoice_id": "INV-2026-12490",
+      "amount": 320.16
+     },
+     {
+      "invoice_id": "INV-2026-18011",
+      "amount": 3303.06
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C001's known bank name. The remittance lists three open C001 invoices, and each amount equals that invoice's full open balance: 5,655.96 + 320.16 + 3,303.06 = 9,279.18, the exact payment amount. No credit notes, adjustments or unapplied cash are needed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-038",
+   "scenario": "typo_ref",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.27,
+   "usage": {
+    "input_tokens": 140,
+    "output_tokens": 367,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0100902,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19738",
+      "amount": 2250.89
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "Payer matches C006 (Constructora Montes del Sur SA). The remittance cites #19783, but INV-2026-19783 is only 684.52. The payment of 2,250.89 exactly matches C006's open INV-2026-19738, whose number differs from the cited one only by swapped digits (38 vs 83). INV-2026-19738 is therefore fully settled, with no adjustments and nothing unapplied."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-039",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.9,
+   "usage": {
+    "input_tokens": 132,
+    "output_tokens": 352,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.009758200000000002,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C001",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Ambiguous application: the payment exactly matches two open C001 invoices, INV-2026-10197 (PO-446218) and INV-2026-17945 (PO-446262), each USD 3,320.55. There is no remittance or reference to show which one is being paid.",
+    "rationale": "The payer DISTRIBUIDORA ALIMENTOS DEL VALLE SA matches customer C001. The amount of USD 3,320.55 equals the open balance of two different C001 invoices. The bank reference is generic ('TRANSFERENCIA') and no remittance was received, so nothing identifies which invoice is being settled. Route to a human to confirm with the customer."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-040",
+   "scenario": "multi_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.08,
+   "usage": {
+    "input_tokens": 199,
+    "output_tokens": 279,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.008566200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11934",
+      "amount": 4119.75
+     },
+     {
+      "invoice_id": "INV-2026-18387",
+      "amount": 2802.68
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C006's known bank name. The remittance lists INV-2026-11934 (open 4,119.75) and INV-2026-18387 (open 2,802.68), both open C006 invoices. Each amount matches its open balance exactly, and together they total the payment of 6,922.43, so no adjustments are needed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-041",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.29,
+   "usage": {
+    "input_tokens": 132,
+    "output_tokens": 167,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0060582000000000006,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15627",
+      "amount": 3142.76
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "Payer matches C006's known bank name. The reference INV-2026-15627 is an open C006 invoice, and its open balance of 3,142.76 matches the payment amount exactly, so the invoice is fully settled with no adjustments."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-042",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.7,
+   "usage": {
+    "input_tokens": 170,
+    "output_tokens": 231,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007490200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-10369",
+      "amount": 2627.0
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is HOTEL BAHIA SERENA SRL, which is customer C005. The remittance states this is a partial payment of $2,627.00 against INV-2026-10369, an open invoice of 6,567.40, under a payment arrangement agreed with the credit department. The full 2,627.00 is allocated to that invoice, leaving 3,940.40 open. No credit notes or adjustments apply, and the posting balances."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-043",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 15.3,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 1697,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0366542,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C012",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-19014",
+      "amount": 7196.67
+     },
+     {
+      "invoice_id": "INV-2026-14561",
+      "amount": 4912.65
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is the parent company C010, which can pay invoices for its subsidiaries. No remittance was received, so the match is by amount. Two open C012 (Pacífico Mayoreo) invoices, INV-2026-19014 (7,196.67) and INV-2026-14561 (4,912.65), sum exactly to 12,109.32. Both are within the C010 group. A search of other combinations of open group items found no alternative exact match, though larger combinations were not exhaustively checked. Net-30 terms, so no discount applies."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-044",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.21,
+   "usage": {
+    "input_tokens": 181,
+    "output_tokens": 352,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.009954200000000002,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C001",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16405",
+      "amount": 5897.62
+     },
+     {
+      "invoice_id": "INV-2026-18134",
+      "amount": 1599.39
+     }
+    ],
+    "credit_notes": [
+     {
+      "credit_note_id": "CN-2026-0412",
+      "amount": 366.43
+     }
+    ],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C001's known bank name. The remittance names two open C001 invoices: INV-2026-16405 (5,897.62) and INV-2026-18134 (1,599.39), which total 7,497.01. It also nets the October goods-return credit note, CN-2026-0412 (366.43). 7,497.01 - 366.43 = 7,130.58, which equals the payment exactly."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-045",
+   "scenario": "exact_ref",
+   "difficulty": "easy",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.78,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 192,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0065542000000000005,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14717",
+      "amount": 5358.71
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C008 (Agroexportadora Tierra Fértil S.A.) by its known bank name. The bank reference names INV-2026-14717, a C008 invoice with an open balance of exactly USD 5,358.71, which equals the payment amount. This is a full settlement with no adjustments needed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-046",
+   "scenario": "early_discount",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.87,
+   "usage": {
+    "input_tokens": 147,
+    "output_tokens": 410,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0109782,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C007",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-10994",
+      "amount": 5862.74
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "early_payment_discount",
+      "invoice_id": "INV-2026-10994",
+      "amount": 117.25,
+      "evidence": "Aplicamos el descuento por pronto pago según condiciones comerciales."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is Tecnologías Pura Vida (C007), whose terms are 2% 10 days, net 30. The payment references INV-2026-10994, issued 2026-11-17 for 5,862.74. The value date 2026-11-19 is 2 days after issue, so it falls inside the 10-day discount window. The earned 2% discount is 117.25, and 5,862.74 - 117.25 = 5,745.49, which equals the payment exactly."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-047",
+   "scenario": "partial_payment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.04,
+   "usage": {
+    "input_tokens": 175,
+    "output_tokens": 220,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007290200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17564",
+      "amount": 3942.0
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "Payer matches C006 Constructora Montes del Sur. The remittance explicitly states a partial payment (abono parcial) of 3,942.00 toward INV-2026-17564, which is open at 7,883.35, under an agreed payment plan. The 3,942.00 is allocated as a partial payment, leaving a 3,941.35 open balance on the invoice. No adjustments are needed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-048",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 9.45,
+   "usage": {
+    "input_tokens": 117,
+    "output_tokens": 1102,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0246982,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-17301",
+      "amount": 8128.44
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer 'FERRET EL ROBLE' is a truncated form of FERRETERIA EL ROBLE LTDA (C003). No remittance was received, but the USD 8,128.44 payment exactly matches the open balance of C003 invoice INV-2026-17301 (PO-421538, due 2026-11-13). No other combination of C003 open items equals this amount, so the single invoice is settled in full."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-049",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.12,
+   "usage": {
+    "input_tokens": 140,
+    "output_tokens": 410,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0109502,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C004",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "The customer took an unearned 2% early-payment discount (USD 61.42) on INV-2026-12987. The invoice was issued 2026-10-12, so the 10-day window closed 2026-10-22, but the payment value date is 2026-11-18. This is a collections dispute.",
+    "rationale": "The payer matches Farmacias Vida Plena (C004), whose terms are 2% 10 days, net 45. The reference INV-2026-12987 has an open balance of 3,070.90, and 3,070.90 less 2% (61.42) equals the payment of 3,009.48 exactly. The remittance says the 2% discount was applied, but the payment is outside the discount window. The shortfall therefore cannot be booked as a discount, so the payment is routed to review."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-050",
+   "scenario": "deduction",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.25,
+   "usage": {
+    "input_tokens": 176,
+    "output_tokens": 435,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0115942,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C009",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14552",
+      "amount": 4896.88
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "short_payment_deduction",
+      "invoice_id": "INV-2026-14552",
+      "amount": 168.0,
+      "evidence": "Rebajamos $168.00 por 7 unidades dañadas en la entrega (reclamo RC-391)."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C009, Logística Central del Caribe, exactly. The remittance names INV-2026-14552, which is open at 4,896.88. The payment of 4,728.88 is 168.00 short. The customer explicitly explains this as a deduction for 7 units damaged in delivery (claim RC-391), so it is booked as a short-payment deduction. Posting check: 4,896.88 - 168.00 = 4,728.88."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-051",
+   "scenario": "group_payment",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 11.32,
+   "usage": {
+    "input_tokens": 131,
+    "output_tokens": 1273,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0281742,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C010",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-16804",
+      "amount": 7405.77
+     },
+     {
+      "invoice_id": "INV-2026-15878",
+      "amount": 3833.86
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer is the parent company C010 (Grupo Comercial Pacífico), and no remittance was received. Within the C010/C011/C012 group, two open invoices sum exactly to the payment: INV-2026-16804 (C011, 7,405.77) + INV-2026-15878 (C012, 3,833.86) = 11,239.63. Both are past due, which fits a group supplier payment run. No other combination checked matched exactly, though the search was not exhaustive. The parent may pay subsidiary invoices, so the cross-subsidiary application is allowed."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-052",
+   "scenario": "unearned_discount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 5.04,
+   "usage": {
+    "input_tokens": 141,
+    "output_tokens": 469,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.012134200000000001,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C002",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Unearned early-payment discount. The customer deducted 2% (USD 176.47) on INV-2026-19652, which was issued 2026-10-13. The 10-day discount window closed 2026-10-23, but the payment value date is 2026-11-16. This is a collections dispute, not an allowable deduction.",
+    "rationale": "The payer SUPERMERCADOS LA SABANA SA matches C002, which has 2% 10-day, net 30 terms. The reference INV-2026-19652 has an open balance of 8,823.28. Taking 2% off gives 8,823.28 - 176.47 = 8,646.81, which equals the payment exactly, and the remittance says the 2% prompt-payment discount was applied. However, the payment arrived 34 days after the invoice was issued, well outside the 10-day window, so the discount was not earned. Routing to review for collections follow-up on the 176.47 shortfall."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-053",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.08,
+   "usage": {
+    "input_tokens": 166,
+    "output_tokens": 226,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007374200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-18088",
+      "amount": 4463.38
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 1000.0,
+    "review_reason": "",
+    "rationale": "The payer name matches C006 exactly. INV-2026-18088 belongs to C006 and has an open balance of 4,463.38. The payment of 5,463.38 exceeds that balance by exactly 1,000.00. The remittance states this excess is an advance for the next order, so it is left unapplied on the customer's account. Posting check: 4,463.38 + 1,000.00 = 5,463.38."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-054",
+   "scenario": "payer_alias",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.38,
+   "usage": {
+    "input_tokens": 120,
+    "output_tokens": 455,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.011770200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C008",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-15685",
+      "amount": 679.66
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer 'AGROEXP TIERRA FERTIL' is a truncated form of Agroexportadora Tierra Fértil S.A. (C008). There is no remittance advice, but USD 679.66 exactly matches the open balance of INV-2026-15685. No other combination of C008's open invoices, with or without credit note CN-2026-0407, produces this amount, so the invoice is fully settled."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-055",
+   "scenario": "credit_note",
+   "difficulty": "hard",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.2,
+   "usage": {
+    "input_tokens": 171,
+    "output_tokens": 339,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0096542,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C005",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-11320",
+      "amount": 8016.79
+     },
+     {
+      "invoice_id": "INV-2026-12725",
+      "amount": 6028.52
+     }
+    ],
+    "credit_notes": [
+     {
+      "credit_note_id": "CN-2026-0416",
+      "amount": 555.36
+     }
+    ],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer name matches Hotel Bahía Serena (C005). The remittance names INV-2026-11320 (8,016.79) and INV-2026-12725 (6,028.52), both open, and nets the November merchandise-return credit note CN-2026-0416 (555.36). 14,045.31 - 555.36 = 13,489.95, which equals the payment exactly."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-056",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.19,
+   "usage": {
+    "input_tokens": 134,
+    "output_tokens": 365,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0100262,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C001",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Possible duplicate payment: the payment references only INV-2026-18758, which is already fully paid, and the amount (USD 6,223.76) exactly matches that invoice's original amount.",
+    "rationale": "The payer is identified as C001, Distribuidora Alimentos del Valle S.A., from an exact bank-name match. The bank reference cites INV-2026-18758 (PO-465187, USD 6,223.76), which is already paid. No open C001 invoice or combination is indicated as an alternative, and no remittance was received. This looks like a possible duplicate payment, so it is routed to review rather than applied or left unapplied."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-057",
+   "scenario": "bank_fee",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.46,
+   "usage": {
+    "input_tokens": 165,
+    "output_tokens": 326,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0093702,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C006",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-14422",
+      "amount": 4270.64
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [
+     {
+      "type": "bank_fee",
+      "invoice_id": "INV-2026-14422",
+      "amount": 15.0,
+      "evidence": "Payment of invoice(s) INV-2026-14422 sent by international wire. Gross amount USD 4,270.64."
+     }
+    ],
+    "unapplied": 0.0,
+    "review_reason": "",
+    "rationale": "The payer matches C006's known bank name. The remittance references INV-2026-14422, which has an open balance of 4,270.64 and matches the stated gross amount. Net received is 4,255.64, a shortfall of 15.00. That is consistent with intermediary charges on an international wire, is under the USD 50 limit, and nothing else explains it. C006 has net 60 terms, so there is no discount. Settle the invoice in full and book a 15.00 bank fee."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-058",
+   "scenario": "ambiguous_amount",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 4.21,
+   "usage": {
+    "input_tokens": 122,
+    "output_tokens": 301,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.008698200000000001,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C003",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Ambiguous application: payment of USD 4,468.02 exactly matches two open C003 invoices (INV-2026-12887 and INV-2026-12478, both 4,468.02). There is no remittance or reference to distinguish between them.",
+    "rationale": "The payer was identified as C003 (Ferretería El Roble Ltda.) from the known bank name. The amount exactly matches two open invoices: INV-2026-12887 (issued 2026-10-03, due 2026-11-02) and INV-2026-12478 (issued 2026-10-13, due 2026-11-12). The payment has no invoice reference, PO number or remittance advice, so nothing indicates which invoice is being paid. It is routed to a human to confirm with the customer."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-059",
+   "scenario": "overpayment",
+   "difficulty": "medium",
+   "status": "applied",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 2.67,
+   "usage": {
+    "input_tokens": 160,
+    "output_tokens": 241,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.007650200000000001,
+   "decision": {
+    "decision": "apply",
+    "customer_id": "C003",
+    "allocations": [
+     {
+      "invoice_id": "INV-2026-10965",
+      "amount": 8785.79
+     }
+    ],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 250.0,
+    "review_reason": "",
+    "rationale": "The payer FERRETERIA EL ROBLE LTDA matches customer C003. The remittance names INV-2026-10965, which has an open balance of 8,785.79. The payment of 9,035.79 is exactly 250.00 more than that, and the customer explicitly says the extra is an advance for the next order. So the invoice is fully settled and 250.00 is left unapplied on the account: 8,785.79 + 250.00 = 9,035.79."
+   },
+   "rejected": []
+  },
+  {
+   "payment_id": "PAY-060",
+   "scenario": "already_paid",
+   "difficulty": "review",
+   "status": "review",
+   "outcome": "correct",
+   "attempts": 1,
+   "seconds": 3.98,
+   "usage": {
+    "input_tokens": 122,
+    "output_tokens": 341,
+    "cache_read_tokens": 10951,
+    "cache_write_tokens": 0
+   },
+   "cost_usd": 0.0094982,
+   "decision": {
+    "decision": "review",
+    "customer_id": "C003",
+    "allocations": [],
+    "credit_notes": [],
+    "adjustments": [],
+    "unapplied": 0.0,
+    "review_reason": "Possible duplicate payment: the only referenced invoice, INV-2026-16864 (USD 412.11), is already fully paid, and no open C003 item matches this amount.",
+    "rationale": "The payer is Ferretería El Roble Ltda. (C003), which matches the known bank name. The bank reference cites INV-2026-16864, a C003 invoice for USD 412.11. That invoice shows a 0.00 open balance (paid). No remittance was received. No open C003 invoice or other combination is indicated by an exact USD 412.11 match. Because the payment references only an already-paid invoice, it should be routed to review as a possible duplicate rather than applied."
+   },
+   "rejected": []
+  }
+ ]
+}
